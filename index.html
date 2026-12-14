@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juan Villa — Film Editor</title>
+<meta name="description" content="Juan Villa, film editor & creative partner. Shaping moments. Crafting the flow.">
+<meta property="og:title" content="Juan Villa — Film Editor">
+<meta property="og:image" content="https://juanvilla.work/assets/juan.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?display=swap&family=Inter:ital,wght@0,200;0,500;0,600;1,200;1,500;1,600" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band"><h1>Juan Villa</h1></header>
+<main>
+  <section class="intro">
+    <h2>The work happens in the edit</h2>
+    <p>Shaping moments. Crafting the flow.</p>
+  </section>
+  <nav class="tabs" id="tabs" aria-label="Filter by category"></nav>
+  <section class="grid" id="grid"></section>
+  <section class="about">
+    <h2>I'm Juan Villa, film editor &amp; creative partner</h2>
+    <img src="assets/juan.jpg" alt="Juan Villa" width="450" height="450" loading="lazy">
+    <p>Every film starts somewhere different.<br>Some are guided, some discovered.<br>All are edited thoughtfully.</p>
+    <ul class="icons">
+      <li><a href="https://www.upwork.com/freelancers/juanvillaeditor?mp_source=share" target="_blank" rel="noopener" aria-label="Upwork"><svg viewBox="0 0 24 24"><path d="M18.56 13.88c-1.03 0-2-.44-2.87-1.15l.21-1v-.04c.19-1.06.8-2.84 2.66-2.84a2.53 2.53 0 0 1 0 5.06zm0-7.62c-2.37 0-4.2 1.54-4.95 4.07-1.14-1.71-2-3.77-2.5-5.5H8.56v6.67a2.24 2.24 0 1 1-4.48 0V4.83H1.53v6.67a4.79 4.79 0 1 0 9.58 0v-1.12c.47.97 1.04 1.95 1.73 2.81l-1.46 6.86h2.6l1.06-4.98c.92.6 1.98.97 3.52.97a5.08 5.08 0 0 0 0-10.16z"/></svg></a></li>
+      <li><a href="mailto:juanvilla.editor@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7zm16 3l-8 5-8-5v7h16z"/></svg></a></li>
+    </ul>
+  </section>
+</main>
+<div class="modal" id="modal" hidden>
+  <button class="close" id="close" aria-label="Close">×</button>
+  <div class="player"><iframe id="frame" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen" allowfullscreen></iframe></div>
+</div>
+<script src="projects.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
