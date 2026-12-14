@@ -19,12 +19,13 @@ h2{font-weight:500;font-size:2.25em;letter-spacing:-.075rem;line-height:1.3}
 .card:hover span{opacity:1}
 .card.hide{display:none}
 .about{text-align:center;margin-top:9rem;display:flex;flex-direction:column;align-items:center;gap:2rem}
-.about img{width:min(450px,100%);height:auto}
-.about p{margin:0}
-.icons{list-style:none;display:flex;gap:1.5rem;margin-top:.5rem}
-.icons a{display:flex;align-items:center;justify-content:center;width:3em;height:3em;border-radius:50%;background:var(--sand);transition:transform .25s ease}
+.about img{width:225px;max-width:50%;height:auto;border-radius:16px;display:block}
+.about p{margin:0;line-height:1.75}
+.about strong{font-weight:600;color:#fff}
+.icons{list-style:none;display:flex;justify-content:center;gap:1rem;margin:0}
+.icons a{display:flex;align-items:center;justify-content:center;width:3rem;height:3rem;border-radius:50%;background:var(--sand);transition:transform .25s ease}
 .icons a:hover{transform:scale(1.1)}
-.icons svg{width:55%;height:55%;fill:var(--ink)}
+.icons svg{width:1.5rem;height:1.5rem;fill:var(--ink);display:block}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;z-index:10;padding:2rem}
 .modal[hidden]{display:none}
 .player{width:min(1200px,100%);aspect-ratio:16/9}
