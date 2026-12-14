@@ -1,7 +1,7 @@
 // Edita aquí tu portafolio. Para agregar un trabajo: copia una línea, pon la miniatura en assets/thumbs/
-// y el ID del video de Bunny. Categorías: videoclip, narrative, weddings, commercial, documentary
+// y el ID del video de Bunny. Categorías: videoclip (Music Videos), narrative, commercial, documentary, weddings
 const BUNNY = "https://player.mediadelivery.net/embed/568964/";
-const CATEGORIES = { videoclip: "Videoclip", narrative: "Narrative", weddings: "Weddings", commercial: "Commercial", documentary: "Documentary" };
+const CATEGORIES = { videoclip: "Music Videos", narrative: "Narrative", commercial: "Commercial", documentary: "Documentary", weddings: "Weddings" };
 const PROJECTS = [
   { img: "image08", video: "1ec76445-b37c-41c8-9106-784c2ee3804e", cat: "narrative", title: "" },
   { img: "image06", video: "877967f8-36bc-439d-9ba3-d99af2b0a144", cat: "documentary", title: "El Primer Tour de mi Vida" },
