@@ -1,7 +1,7 @@
 // Edita aquí tu portafolio. Para agregar un trabajo: copia una línea, pon la miniatura en assets/thumbs/
 // y el ID del video de Bunny. Categorías: videoclip (Music Videos), narrative, commercial, weddings
 const BUNNY = "https://player.mediadelivery.net/embed/568964/";
-const CATEGORIES = { videoclip: "Music Videos", narrative: "Narrative", commercial: "Commercial", weddings: "Weddings", travel: "Travel" };
+const CATEGORIES = { videoclip: "Music Videos", narrative: "Narrative", commercial: "Commercial", weddings: "Weddings" };
 const PROJECTS = [
   { img: "image06", video: "877967f8-36bc-439d-9ba3-d99af2b0a144", cat: "narrative", title: "El Primer Tour de mi Vida" },
   { img: "image08", video: "1ec76445-b37c-41c8-9106-784c2ee3804e", cat: "videoclip", title: "" },
@@ -41,6 +41,6 @@ const PROJECTS = [
   { img: "image20", video: "8b36da29-e9a5-4718-889a-5c2b79d6993b", cat: "narrative", title: "" },
   { img: "image16", video: "e3ff935a-10b1-43e0-89a3-ec25ebed77b0", cat: "videoclip", title: "The Young Lo — Skate Project" },
   { img: "image36", video: "c65543f6-31f1-4fcf-bd49-a02142515b4a", cat: "videoclip", title: "" },
-  { img: "image02", video: "f1b32231-e306-447d-82b8-14bd0b1331d3", cat: "travel", title: "Golden Gate Bridge" },
+  { img: "image02", video: "f1b32231-e306-447d-82b8-14bd0b1331d3", cat: "narrative", title: "Golden Gate Bridge" },
   { img: "image28", video: "bea57ac0-1b49-4093-990b-b120180e1fe4", cat: "videoclip", title: "Gia Levé — Postcards from the Heart" },
 ];
