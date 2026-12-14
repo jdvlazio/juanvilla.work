@@ -1,7 +1,7 @@
 // Edita aquí tu portafolio. Para agregar un trabajo: copia una línea, pon la miniatura en assets/thumbs/
 // y el ID del video de Bunny. Categorías: videoclip (Music Videos), narrative, commercial, documentary, weddings
 const BUNNY = "https://player.mediadelivery.net/embed/568964/";
-const CATEGORIES = { videoclip: "Music Videos", narrative: "Narrative", commercial: "Commercial", documentary: "Documentary", weddings: "Weddings" };
+const CATEGORIES = { videoclip: "Music Videos", narrative: "Narrative", commercial: "Commercial", documentary: "Documentary", weddings: "Weddings", travel: "Travel" };
 const PROJECTS = [
   { img: "image08", video: "1ec76445-b37c-41c8-9106-784c2ee3804e", cat: "narrative", title: "" },
   { img: "image06", video: "877967f8-36bc-439d-9ba3-d99af2b0a144", cat: "documentary", title: "El Primer Tour de mi Vida" },
@@ -32,14 +32,14 @@ const PROJECTS = [
   { img: "image27", video: "24c147cf-bf56-40c7-98d0-995f20d77fca", cat: "weddings", title: "" },
   { img: "image37", video: "1f34ce99-6141-4010-aa76-57b8ee9c8fc4", cat: "commercial", title: "Travel Excites Me" },
   { img: "image38", video: "3598f38e-509a-4e62-aa57-196d86b92001", cat: "videoclip", title: "Trap God Streets" },
-  { img: "image39", video: "e414f599-cc8e-46d5-938e-d328a0f43512", cat: "documentary", title: "" },
+  { img: "image39", video: "e414f599-cc8e-46d5-938e-d328a0f43512", cat: "commercial", title: "" },
   { img: "image40", video: "06c8eb94-08e9-436f-b057-9d515db00601", cat: "videoclip", title: "Zack King — Real You" },
   { img: "image41", video: "0fb5c7ce-86db-4376-9e23-53b957bb3558", cat: "commercial", title: "" },
   { img: "image18", video: "65ac9014-eb76-4fa4-9af0-35583d799e9d", cat: "commercial", title: "Celsia" },
   { img: "image24", video: "beabd390-9fca-4cb5-9324-7f8af3fbb20d", cat: "videoclip", title: "Cam Swank — Calabasas Freestyle" },
   { img: "image15", video: "7cd91ff6-421f-4b0f-8b18-0d00c6d39484", cat: "weddings", title: "" },
-  { img: "image16", video: "e3ff935a-10b1-43e0-89a3-ec25ebed77b0", cat: "documentary", title: "The Young Lo — Skate Project" },
-  { img: "image02", video: "f1b32231-e306-447d-82b8-14bd0b1331d3", cat: "documentary", title: "Golden Gate Bridge" },
+  { img: "image16", video: "e3ff935a-10b1-43e0-89a3-ec25ebed77b0", cat: "videoclip", title: "The Young Lo — Skate Project" },
+  { img: "image02", video: "f1b32231-e306-447d-82b8-14bd0b1331d3", cat: "travel", title: "Golden Gate Bridge" },
   { img: "image36", video: "c65543f6-31f1-4fcf-bd49-a02142515b4a", cat: "videoclip", title: "" },
   { img: "image28", video: "bea57ac0-1b49-4093-990b-b120180e1fe4", cat: "videoclip", title: "Gia Levé — Postcards from the Heart" },
   { img: "image20", video: "8b36da29-e9a5-4718-889a-5c2b79d6993b", cat: "narrative", title: "" },
