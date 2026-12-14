@@ -1,21 +1,21 @@
 // Edita aquí tu portafolio. Para agregar un trabajo: copia una línea, pon la miniatura en assets/thumbs/
-// y el ID del video de Bunny. Categorías: videoclip (Music Videos), narrative, commercial, documentary, weddings
+// y el ID del video de Bunny. Categorías: videoclip (Music Videos), narrative, commercial, weddings
 const BUNNY = "https://player.mediadelivery.net/embed/568964/";
-const CATEGORIES = { videoclip: "Music Videos", narrative: "Narrative", commercial: "Commercial", documentary: "Documentary", weddings: "Weddings", travel: "Travel" };
+const CATEGORIES = { videoclip: "Music Videos", narrative: "Narrative", commercial: "Commercial", weddings: "Weddings", travel: "Travel" };
 const PROJECTS = [
-  { img: "image08", video: "1ec76445-b37c-41c8-9106-784c2ee3804e", cat: "narrative", title: "" },
-  { img: "image06", video: "877967f8-36bc-439d-9ba3-d99af2b0a144", cat: "documentary", title: "El Primer Tour de mi Vida" },
+  { img: "image08", video: "1ec76445-b37c-41c8-9106-784c2ee3804e", cat: "videoclip", title: "" },
+  { img: "image06", video: "877967f8-36bc-439d-9ba3-d99af2b0a144", cat: "narrative", title: "El Primer Tour de mi Vida" },
   { img: "image23", video: "132f4c5d-53d8-439d-9391-216a410770f9", cat: "videoclip", title: "" },
   { img: "image03", video: "340a995b-5269-4390-8238-9505b60396b0", cat: "weddings", title: "David + Karay" },
   { img: "image26", video: "286c6512-884d-4beb-af61-17a155230431", cat: "videoclip", title: "The Night — Xinix" },
   { img: "image13", video: "11ff607a-a481-4917-8c2c-023bffb9254d", cat: "weddings", title: "" },
   { img: "image05", video: "d61ab342-0a3c-488c-a784-dd803a08e616", cat: "videoclip", title: "My Year" },
   { img: "image07", video: "a073f5d6-0ff8-4b46-81ae-532010990e95", cat: "narrative", title: "" },
-  { img: "image11", video: "1220beb2-9860-4b88-b246-b9d49e5877a9", cat: "narrative", title: "" },
+  { img: "image11", video: "1220beb2-9860-4b88-b246-b9d49e5877a9", cat: "commercial", title: "" },
   { img: "image04", video: "0d83c60e-bc4e-4c5c-a29e-e9ec3a15861c", cat: "videoclip", title: "Future You and Me (Remix)" },
   { img: "image09", video: "a38113ad-335a-4e3a-bd50-fde3ee8906a3", cat: "commercial", title: "" },
   { img: "image19", video: "90385b05-e3b7-43e2-bfe5-f58c0030f570", cat: "weddings", title: "Alyssa & Mike" },
-  { img: "image21", video: "9f5a8ee0-436b-4e86-b885-14db3cebf22a", cat: "documentary", title: "Historias con Luz Verde" },
+  { img: "image21", video: "9f5a8ee0-436b-4e86-b885-14db3cebf22a", cat: "narrative", title: "Historias con Luz Verde" },
   { img: "image31", video: "0cf6694b-b29e-4d44-97e2-f4d7aca55d43", cat: "weddings", title: "" },
   { img: "image17", video: "f671ddf1-b66d-4f6c-abd4-e56fd223ce00", cat: "commercial", title: "Dull Knives" },
   { img: "image22", video: "8f3b6a96-8e31-40f2-9304-d8d1dd56b258", cat: "videoclip", title: "" },
