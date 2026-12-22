@@ -4,9 +4,8 @@ const filters=[['all','All'],...used.map(c=>[c,CATEGORIES[c]])];
 tabs.innerHTML=filters.map(([k,l])=>`<button data-f="${k}" aria-pressed="${k==='all'}">${l}</button>`).join('');
 const clock=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
 const esc=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
-const sizes=p=>p.featured?'(max-width:736px) 100vw, (max-width:1100px) 33vw, 620px':'(max-width:736px) 50vw, (max-width:1100px) 33vw, 300px';
-grid.innerHTML=PROJECTS.map((p,i)=>{const t=esc(p.title),by=esc(p.by||CATEGORIES[p.cat]);return `<button class="card${p.featured?' big':''}" data-i="${i}" data-cat="${p.cat}" data-video="${p.video}" aria-label="Play ${t}, ${by}, ${clock(p.sec)}"><span class="thumb"><img src="assets/web/${p.img}-640.webp" srcset="assets/web/${p.img}-640.webp 640w, assets/web/${p.img}-1200.webp 1200w" sizes="${sizes(p)}" alt="" loading="${i<8?'eager':'lazy'}" width="640" height="360"><span class="strip"></span><span class="cap"><b>${t}</b><span class="row"><i>${by}</i><time>${clock(p.sec)}</time></span></span><span class="head"></span></span></button>`;}).join('');
-function apply(f){grid.classList.toggle('all',f==='all');tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));grid.querySelectorAll('.card').forEach(c=>{const h=f!=='all'&&c.dataset.cat!==f;c.classList.toggle('hide',h);if(!h){c.style.animation='none';c.offsetWidth;c.style.animation='';}});}
+grid.innerHTML=PROJECTS.map((p,i)=>{const t=esc(p.title),by=esc(p.by||CATEGORIES[p.cat]);return `<button class="card" data-i="${i}" data-cat="${p.cat}" data-video="${p.video}" aria-label="Play ${t}, ${by}, ${clock(p.sec)}"><span class="thumb"><img src="assets/web/${p.img}-640.webp" srcset="assets/web/${p.img}-640.webp 640w, assets/web/${p.img}-1200.webp 1200w" sizes="(max-width:736px) 50vw, (max-width:1100px) 33vw, 300px" alt="" loading="${i<8?'eager':'lazy'}" width="640" height="360"><span class="strip"></span><span class="cap"><b>${t}</b><span class="row"><i>${by}</i><time>${clock(p.sec)}</time></span></span><span class="head"></span></span></button>`;}).join('');
+function apply(f){tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));grid.querySelectorAll('.card').forEach(c=>{const h=f!=='all'&&c.dataset.cat!==f;c.classList.toggle('hide',h);if(!h){c.style.animation='none';c.offsetWidth;c.style.animation='';}});}
 tabs.onclick=e=>{const b=e.target.closest('button');if(!b)return;apply(b.dataset.f);history.replaceState(null,'',b.dataset.f==='all'?location.pathname:'#'+b.dataset.f);if(tabs.getBoundingClientRect().top<=48)window.scrollTo({top:grid.offsetTop-tabs.offsetHeight-48-24,behavior:'smooth'});};
 if(filters.some(([k])=>k===location.hash.slice(1)))apply(location.hash.slice(1));
 
@@ -36,5 +35,4 @@ function close(){if(modal.hidden)return;modal.hidden=true;frame.src='';document.
 $('close').onclick=close;$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
 modal.onclick=e=>{if(e.target===modal)close();};
 document.onkeydown=e=>{if(modal.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);};
-grid.classList.toggle('all',!filters.some(([k])=>k===location.hash.slice(1)));
 if(location.hash.startsWith('#/')){const i=PROJECTS.findIndex(p=>'#/'+slug(p)===location.hash);if(i>=0)play(grid.children[i]);}
