@@ -2,15 +2,17 @@
 // y el ID del video de Bunny. title = obra, by = artista o cliente (opcional), sec = duración en segundos.
 // Los fotogramas del hover van en assets/strips/ (tira horizontal de cuadros de 640x360).
 // Categorías: videoclip (Music Videos), narrative, commercial, weddings
+// featured: true = sale grande al inicio (usar en 4).
 const BUNNY = "https://player.mediadelivery.net/embed/568964/";
 const CATEGORIES = { videoclip: "Music Videos", narrative: "Narrative", commercial: "Commercial", weddings: "Weddings" };
 const PROJECTS = [
-  { img: "image06", video: "877967f8-36bc-439d-9ba3-d99af2b0a144", cat: "narrative", title: "El Primer Tour de mi Vida", by: "Camilo", sec: 117 },
-  { img: "image08", video: "1ec76445-b37c-41c8-9106-784c2ee3804e", cat: "videoclip", title: "Rolls Along", by: "HARE", sec: 233 },
+  { img: "image08", video: "1ec76445-b37c-41c8-9106-784c2ee3804e", cat: "videoclip", title: "Rolls Along", by: "HARE", sec: 233, featured: true },
+  { img: "image06", video: "877967f8-36bc-439d-9ba3-d99af2b0a144", cat: "narrative", title: "El Primer Tour de mi Vida", by: "Camilo", sec: 117, featured: true },
+  { img: "image07", video: "a073f5d6-0ff8-4b46-81ae-532010990e95", cat: "narrative", title: "Uno Vuelve Siempre", by: "", sec: 30, featured: true },
+  { img: "image14", video: "4f80861e-c856-4b11-b297-e18793d31830", cat: "videoclip", title: "Besándote", by: "Piso 21 feat. Anne-Marie", sec: 202, featured: true },
   { img: "image03", video: "340a995b-5269-4390-8238-9505b60396b0", cat: "weddings", title: "David & Karay", by: "", sec: 461 },
   { img: "image23", video: "132f4c5d-53d8-439d-9391-216a410770f9", cat: "videoclip", title: "Some Day (Live)", by: "Haro & The Dark", sec: 313 },
   { img: "image19", video: "90385b05-e3b7-43e2-bfe5-f58c0030f570", cat: "weddings", title: "Alyssa & Mike", by: "", sec: 472 },
-  { img: "image07", video: "a073f5d6-0ff8-4b46-81ae-532010990e95", cat: "narrative", title: "Uno Vuelve Siempre", by: "", sec: 30 },
   { img: "image26", video: "286c6512-884d-4beb-af61-17a155230431", cat: "videoclip", title: "The Night", by: "XINIX", sec: 154 },
   { img: "image13", video: "11ff607a-a481-4917-8c2c-023bffb9254d", cat: "weddings", title: "Margaret & Coady", by: "", sec: 300 },
   { img: "image05", video: "d61ab342-0a3c-488c-a784-dd803a08e616", cat: "videoclip", title: "My Year", by: "12 Rods", sec: 183 },
@@ -32,7 +34,6 @@ const PROJECTS = [
   { img: "image32", video: "492a1b1a-715e-4ce1-b55f-3545f317b49f", cat: "videoclip", title: "Debí", by: "Dob Disla", sec: 231 },
   { img: "image27", video: "24c147cf-bf56-40c7-98d0-995f20d77fca", cat: "weddings", title: "Madisen & Max", by: "", sec: 322 },
   { img: "image37", video: "1f34ce99-6141-4010-aa76-57b8ee9c8fc4", cat: "commercial", title: "Travel Excites Me", by: "Kinto", sec: 35 },
-  { img: "image14", video: "4f80861e-c856-4b11-b297-e18793d31830", cat: "videoclip", title: "Besándote", by: "Piso 21 feat. Anne-Marie", sec: 202 },
   { img: "image18", video: "65ac9014-eb76-4fa4-9af0-35583d799e9d", cat: "commercial", title: "Dile hola a la nueva era de la energía", by: "Celsia", sec: 44 },
   { img: "image15", video: "7cd91ff6-421f-4b0f-8b18-0d00c6d39484", cat: "weddings", title: "Jacqueline & Josh", by: "", sec: 290 },
   { img: "image38", video: "3598f38e-509a-4e62-aa57-196d86b92001", cat: "videoclip", title: "Trap God", by: "Streets", sec: 219 },
